@@ -1,0 +1,4 @@
+textual>=0.52.0
+imapclient>=2.3.1
+html2text>=2020.1.16
+keyring>=24.0.0
